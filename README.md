@@ -8,14 +8,36 @@
   <a href="https://mauri-dev.online"><img src="https://img.shields.io/badge/Mauri--Dev-co--founder-16a34a?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Mauri-Dev"></a>
 </p>
 
+## 👋 About me
+
+### El Mouthenna Ahmed Baba
+**Full-stack developer · Co-founder of [Mauri-Dev](https://mauri-dev.online)** — 📍 Nouakchott, Mauritania
+
+| | |
+|---|---|
+| 💻 **Profession** | Full-stack developer: Next.js · FastAPI · Cloud |
+| 🎓 **Studies** | Licence in Information Systems Development (DSI), 2025 – 2028 |
+| 🏛️ **Institute** | **SupNum** — Institut Supérieur du Numérique, Nouakchott |
+| 🏢 **Company** | Co-founder of Mauri-Dev, a software studio building apps and websites |
+| 💼 **Experience** | Full-stack developer intern at Ibtikar Network (2026) |
+| 🌍 **Languages** | Arabic (native) · French (good) · English (intermediate) |
+| 🎯 **Open to** | Internships and freelance projects |
+
+### ⚡ What I can do for your team
+
+- **Build a feature end to end**, from the database to the last pixel: React/Next.js front end, FastAPI or Node.js back end, PostgreSQL and Supabase
+- **Ship and run apps in production**: deployments, Cloudflare, video streaming. My apps serve 500+ learners and a school of ~1,000 students every day
+- **Design for local users**: bilingual Arabic/French interfaces that work well on mobile
+- **Lead a small team**: I split the work, coordinate and deliver (K-M, ScamShield, AMPP)
+
+### 🏅 Highlights
+
 <p align="center">
   <img src="https://img.shields.io/badge/🏆_FinTech_Hackathon_Mauritania_2026-semi--finalist-a78bfa?style=flat-square" alt="FinTech Hackathon semi-finalist">
   <img src="https://img.shields.io/badge/🛡️_AI_Build_Hackathon_2026-team_lead-f87171?style=flat-square" alt="AI Build Hackathon team lead">
   <img src="https://img.shields.io/badge/👥_K--M-500%2B_users-60a5fa?style=flat-square" alt="K-M 500+ users">
   <img src="https://img.shields.io/badge/🏫_School_ERP-~1,000_students-34d399?style=flat-square" alt="School ERP ~1,000 students">
 </p>
-
-I build software that people in Mauritania use every day: a maths platform with 500+ learners, an ERP that runs a school of about 1,000 students, and a results site for the national baccalaureate. I'm a co-founder of **[Mauri-Dev](https://mauri-dev.online)** and a student at **SupNum** (Licence DSI, 2025 – 2028).
 
 ---
 
