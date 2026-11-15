@@ -34,7 +34,7 @@
 `Next.js` `TypeScript` `Supabase` `Cloudflare Workers` `Bunny Stream` · 🌐 **[k-m.study](https://k-m.study)** · private repository
 
 <p align="center">
-  <img src="https://mauri-dev.online/_next/image?url=%2Fapi%2Fmedia%2Fkm%2Fimg-6112-mv6n2ncr-1200.webp&w=1200&q=75" alt="K-M screenshot" width="320">
+  <a href="https://k-m.study"><img src="assets/projects/km-screens.jpg" alt="K-M app screens: student home and lessons" width="100%"></a>
 </p>
 
 <br>
