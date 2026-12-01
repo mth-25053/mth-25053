@@ -10,7 +10,7 @@
 
 **El Mouthenna Ahmed Baba** — Full-stack developer · Nouakchott<br>
 🎓 Student in Information Systems Development (DSI) at **SupNum**<br>
-🏢 Co-founder of **[Mauri-Dev](https://mauri-dev.online)** · 💼 Former intern at **[Ibtikar Technologies](https://ibtikartech.com)**
+🏢 Co-founder of **[Mauri-Dev](https://mauri-dev.online)** · 💼 Former intern at **[IBTIKAR Technologies](https://www.linkedin.com/company/70390145/)**
 
 <p align="center">
   <img src="https://img.shields.io/badge/🏆_FinTech_Hackathon_Mauritania_2026-semi--finalist-a78bfa?style=flat-square" alt="FinTech Hackathon semi-finalist">
@@ -97,7 +97,7 @@ Hackathon prototype · web + interactive demo
 | Role | Where | When |
 |---|---|---|
 | **Co-founder** | [Mauri-Dev](https://mauri-dev.online) · software studio, Nouakchott | ongoing |
-| **Full-stack developer intern** | [Ibtikar Technologies](https://ibtikartech.com) ([@IBTIKAR-Technologies](https://github.com/IBTIKAR-Technologies)) · SaaS & digital transformation company. Built a module of a platform for the mining sector (Next.js, MongoDB), with code reviews and CI | Jul – Sep 2026 |
+| **Full-stack developer intern** | [IBTIKAR Technologies](https://www.linkedin.com/company/70390145/) · SaaS & digital transformation company. Built a module of a platform for the mining sector (Next.js, MongoDB), with code reviews and CI | Jul – Sep 2026 |
 
 ## 🧰 Toolkit
 
