@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="mailto:25053@supnum.mr"><img src="https://img.shields.io/badge/Email-25053%40supnum.mr-0f172a?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email"></a>
-  <a href="https://www.linkedin.com/in/el-mouthenna-ahmed-baba-50593b396"><img src="https://img.shields.io/badge/LinkedIn-El%20Mouthenna%20Ahmed%20Baba-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/mouthena-baba-50593b396"><img src="https://img.shields.io/badge/LinkedIn-El%20Mouthenna%20Ahmed%20Baba-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://mauri-dev.online"><img src="https://img.shields.io/badge/Mauri--Dev-co--founder-16a34a?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Mauri-Dev"></a>
 </p>
 
@@ -109,4 +109,4 @@ Only what I've shipped with:
 
 ## 📫 Get in touch
 
-Looking for an internship where I can bring this to a professional team. Reach me by [email](mailto:25053@supnum.mr) or on [LinkedIn](https://www.linkedin.com/in/el-mouthenna-ahmed-baba-50593b396).
+Looking for an internship where I can bring this to a professional team. Reach me by [email](mailto:25053@supnum.mr) or on [LinkedIn](https://www.linkedin.com/in/mouthena-baba-50593b396).
