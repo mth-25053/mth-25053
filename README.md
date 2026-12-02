@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Mouthena Baba — Full-stack developer, co-founder & CEO of Mauri-Dev" width="100%">
+  <img src="assets/banner.svg" alt="El Mouthenna Ahmed Baba — Full-stack developer, co-founder & CEO of Mauri-Dev" width="100%">
 </p>
 
 <p align="center">
