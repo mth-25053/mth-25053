@@ -27,7 +27,7 @@
 
 **Learning platform for Mauritanian lycée maths: video lessons, a quiz after every lesson, chat with the teacher, solved exam papers and an AI exercise assistant.**
 
-- **Project lead.** I proposed the product, split the work across our team of three, and took on most of it
+- **Project & technical lead.** I proposed the product, split the work across our team of three, and took on most of it
 - Built the back end and much of the front end, and set up the infrastructure: Supabase, Cloudflare and video streaming with Bunny, on mobile and desktop
 - In production with **500+ users**; I ship releases and keep the features evolving
 
