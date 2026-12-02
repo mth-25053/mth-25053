@@ -74,13 +74,13 @@ Hackathon prototype · web + interactive demo
 
 <br>
 
-<a href="https://github.com/mth-25053/scamshield-mauritania"><img src="assets/projects/scamshield.svg" alt="ScamShield — AI phishing detection" width="100%"></a>
+<img src="assets/projects/scamshield.svg" alt="ScamShield — AI phishing detection" width="100%">
 
 **AI platform that detects phishing and malicious links aimed at Mauritanian users. Built at the Nouakchott AI Build Hackathon 2026.**
 
 - **Team lead.** I led the team and the FastAPI back end that serves the detection
 
-`Python` `FastAPI` `AI` · [repository](https://github.com/mth-25053/scamshield-mauritania)
+`Python` `FastAPI` `AI`
 
 <br>
 
